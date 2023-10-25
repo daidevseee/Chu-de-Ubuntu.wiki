@@ -1,1 +1,1 @@
-Welcome to the Chu-de-Ubuntu wiki!
+[test](https://vietnix.vn/dang-ky-ten-mien/)
